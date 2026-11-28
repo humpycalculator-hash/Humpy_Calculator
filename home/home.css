@@ -219,7 +219,7 @@
 .glyph-heading.is-chemistry p { color: #047857; }
 .glyph-heading.is-finance { background-color: #DCFCE7; }
 .glyph-heading.is-finance p { color: #15803D; }
-.glyph-heading.is-health { background-color: #FAD1D2; }
-.glyph-heading.is-health p { color: #FF0D12; }
+.glyph-heading.is-health {background-color: #FAD1D2;}
+.glyph-heading.is-health p {color: #991B1B;}
 .glyph-heading.is-conversion { background-color: #FFEDD5; }
 .glyph-heading.is-conversion p { color: #C2410C; }

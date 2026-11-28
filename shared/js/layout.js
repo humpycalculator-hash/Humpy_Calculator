@@ -42,13 +42,20 @@ const navbarHTML = `
       <a href="${siteUrl("about/")}" class="nav-link" data-page="about"><span class="nav-text" data-text="About">About</span></a>
     </nav>
 
-    <div class="nav-right">
-      <div class="theme-picker" id="theme-picker">
-        <button class="theme-btn" id="theme-toggle" aria-expanded="false" aria-haspopup="true">
-          <span class="theme-dot" id="theme-dot"></span>
-          <span class="theme-btn-label">Theme</span>${caret}
-        </button>
-        <div class="theme-dropdown" id="theme-dropdown">
+<div class="nav-right">
+  <div class="theme-picker" id="theme-picker">
+    <button
+      class="theme-btn"
+      id="theme-toggle"
+      aria-label="Choose theme and display mode"
+      aria-expanded="false"
+      aria-haspopup="true"
+    >
+      <span class="theme-dot" id="theme-dot"></span>
+      <span class="theme-btn-label">Theme</span>${caret}
+    </button>
+    
+  <div class="theme-dropdown" id="theme-dropdown">
           ${SITE.themes.map((t) => `
           <button class="theme-option" data-value="${t.value}" title="${t.label}" aria-label="${t.label}">
             <span class="swatch" data-color="${t.color}"></span>

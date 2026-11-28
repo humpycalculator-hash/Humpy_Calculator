@@ -55,9 +55,12 @@
   border-radius: var(--radius-md); color: var(--color-primary); margin-bottom: 0.6rem;
 }
 .calc-card .glyph img {
-  width: 38px; height: 68px; object-fit: contain; flex-shrink: 0; display: block;
-  max-width: 48px !important;
-}
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  max-width: 48px !important; }
 .glyph-heading {
   font-family: var(--font-display); padding: 4px 10px; border-radius: 4px;
   background-color: #e8f1ff; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em;

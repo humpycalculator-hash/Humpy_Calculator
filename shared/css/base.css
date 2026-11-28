@@ -1,3 +1,12 @@
+
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/InterVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 /* base.css — loaded by EVERY page.
    Reset, design tokens (colours, fonts, shadows), colour themes + dark mode, typography, buttons, banners.
    To add a colour theme: copy a :root[data-theme="…"] block below, rename it, and add it to SITE.themes in shared/js/site-config.js.

@@ -191,18 +191,14 @@
 
 /* ---------- More to explore — carousel ---------- */
 .explore .tile .health-tile-image {
-  width: 54%; height: 66%; object-fit: contain; border-radius: 0;
-  filter: brightness(0) invert(1) drop-shadow(0 4px 8px rgba(0, 0, 0, 0.18));
-}
-.explore .tile[data-offset="0"] {
-  outline: 2px solid color-mix(in srgb, var(--color-primary) 50%, transparent); outline-offset: 3px;
-}
-.explore .tile:active {
-  transform: translate(calc(-50% + var(--tile-size) * var(--k)), -50%) scale(calc(var(--s) * 0.97));
-}
-.explore .arrow svg { transition: opacity 0.2s ease; transform: none !important; }
-.explore .arrow-prev:hover svg, .explore .arrow-next:hover svg { transform: none !important; }
-.explore .arrow { animation: none !important; }
+  width: 54%;
+  height: 66%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 0;
+  filter: brightness(0) invert(1) drop-shadow(0 4px 8px rgba(0, 0, 0, 0.18));}
 
 /* ---------- Hero extras ---------- */
 .hero-glyphs .g1 { top: 12%; left: 8%; font-size: 3.2rem; }

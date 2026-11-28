@@ -101,7 +101,7 @@ const tiles = ITEMS.map((item, i) => {
   btn.className = "tile";
   btn.setAttribute("aria-label", item.name);
   btn.innerHTML = item.name === "Health"
-    ? '<img class="health-tile-image" src="assets/health-icon.png" alt="" aria-hidden="true">'
+    ? '<img class="health-tile-image" src="assets/health-icon.webp" alt="" aria-hidden="true">'
     : `<svg viewBox="0 0 64 64" aria-hidden="true">${item.icon}</svg>`;
   btn.addEventListener("click", () => goTo(i));
   stage.appendChild(btn);
